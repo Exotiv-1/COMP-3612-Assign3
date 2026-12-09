@@ -42,3 +42,14 @@ This project is an API for querying art data: artists, paintings, and galleries.
 - [/api/galleries](https://comp-3612-assign3.vercel.app/api/galleries)
 - [/api/galleries/france](https://comp-3612-assign3.vercel.app/api/galleries/france)
 - [/api/galleries/kcvhvxchbkcj](https://comp-3612-assign3.vercel.app/api/galleries/kcvhvxchbkcj)
+
+## Project Files
+| File | Description |
+|---|---|
+| `server.js` | Starts the server and sets up the routes. |
+| `scripts/data-provider.mjs` | Reads the JSON data files. |
+| `scripts/helpers.mjs` | Helper functions that return matches or a JSON error message. |
+| `scripts/artist-router.mjs` | Handles the artist routes. |
+| `scripts/gallery-router.mjs` | Handles the gallery routes. |
+| `scripts/painting-router.mjs` | Handles the painting routes. |
+| `config.env` | Port and data file names. |
