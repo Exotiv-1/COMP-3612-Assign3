@@ -13,7 +13,7 @@ This project is an API for querying art data: artists, paintings, and galleries.
 | `/api/painting/:id` | Returns the painting whose id matches the provided id |
 | `/api/painting/gallery/:id` | Returns the paintings whose gallery id matches the provided id |
 | `/api/painting/artist/:id` | Returns the paintings whose artist id matches the provided id |
-| `/api/painting/year/:min/:max` | Returns the paintings whose yearOfWork is between the two values |
+| `/api/painting/year/:min/:max` | Returns the paintings whose yearOfWork is between the two values (includes both the min and max year) |
 | `/api/painting/title/:text` | Returns the paintings whose title contains the text (case insensitive) |
 | `/api/painting/color/:name` | Returns the paintings with a dominant color of that name (case insensitive) |
 | `/api/artists` | Returns all artists |
