@@ -1,0 +1,16 @@
+{
+  "name": "comp3612-assignment3",
+  "version": "1.0.0",
+  "description": "comp3612-assignment3: an API for the assignment3",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Abdul Mohammad",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "type": "module"
+}
+
